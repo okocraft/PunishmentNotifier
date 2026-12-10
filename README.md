@@ -1,5 +1,5 @@
 ![GitHub release (latest SemVer)](https://img.shields.io/github/v/release/okocraft/PunishmentNotifier)
-![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/okocraft/PunishmentNotifier/maven.yml?branch=master)
+![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/okocraft/PunishmentNotifier/gradle.yml?branch=master)
 ![GitHub](https://img.shields.io/github/license/okocraft/PunishmentNotifier)
 
 # PunishmentNotifier
