@@ -5,6 +5,8 @@ plugins {
 repositories {
     mavenCentral()
     maven("https://mvn-repo.arim.space/affero-gpl3/")
+    // Where the POM of bans-api gets its dependencies (omnibus) from; Maven followed it by itself.
+    maven("https://mvn-repo.arim.space/lesser-gpl3/")
 }
 
 velocityPlugin {
