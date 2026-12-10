@@ -1,8 +1,8 @@
 {
   "id": "punishmentnotifier",
   "name": "PunishmentNotifier",
-  "version": "${project.version}",
-  "description": "${project.description}",
+  "version": "${projectVersion}",
+  "description": "A Velocity plugin that sends notifications to the Discord when the player has been punished by LibertyBans.",
   "authors": [
     "Siroshun09"
   ],

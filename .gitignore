@@ -13,3 +13,10 @@ buildNumber.properties
 # intellij
 /.idea
 *.iml
+
+### Gradle ###
+.gradle
+**/build/
+!src/**/build/
+!gradle-wrapper.jar
+/run
