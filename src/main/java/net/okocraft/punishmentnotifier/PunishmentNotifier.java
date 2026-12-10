@@ -1,7 +1,6 @@
 package net.okocraft.punishmentnotifier;
 
 import com.google.inject.Inject;
-import net.okocraft.punishmentnotifier.webhook.DiscordWebhookClient;
 import com.velocitypowered.api.command.SimpleCommand;
 import com.velocitypowered.api.event.Subscribe;
 import com.velocitypowered.api.event.proxy.ProxyInitializeEvent;
@@ -13,6 +12,7 @@ import net.okocraft.punishmentnotifier.config.Config;
 import net.okocraft.punishmentnotifier.listener.PunishmentListener;
 import net.okocraft.punishmentnotifier.notifier.AltNotifier;
 import net.okocraft.punishmentnotifier.notifier.PlayerNotifier;
+import net.okocraft.punishmentnotifier.webhook.DiscordWebhookClient;
 import org.slf4j.Logger;
 import org.slf4j.helpers.SubstituteLogger;
 import space.arim.libertybans.api.LibertyBans;

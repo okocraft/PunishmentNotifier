@@ -1,10 +1,10 @@
 package net.okocraft.punishmentnotifier.listener;
 
 import com.velocitypowered.api.proxy.ProxyServer;
-import net.okocraft.punishmentnotifier.webhook.DiscordWebhookClient;
-import net.okocraft.punishmentnotifier.webhook.WebhookMessage;
 import net.okocraft.punishmentnotifier.config.Config;
 import net.okocraft.punishmentnotifier.notifier.PlayerNotifier;
+import net.okocraft.punishmentnotifier.webhook.DiscordWebhookClient;
+import net.okocraft.punishmentnotifier.webhook.WebhookMessage;
 import org.jetbrains.annotations.NotNull;
 import space.arim.libertybans.api.LibertyBans;
 import space.arim.libertybans.api.Operator;

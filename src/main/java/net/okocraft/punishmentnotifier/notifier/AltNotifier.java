@@ -1,14 +1,14 @@
 package net.okocraft.punishmentnotifier.notifier;
 
 import com.velocitypowered.api.event.Subscribe;
-import net.okocraft.punishmentnotifier.webhook.DiscordWebhookClient;
-import net.okocraft.punishmentnotifier.webhook.WebhookMessage;
 import com.velocitypowered.api.event.player.ServerPostConnectEvent;
 import net.okocraft.punishmentnotifier.PunishmentNotifier;
 import net.okocraft.punishmentnotifier.config.Config;
 import net.okocraft.punishmentnotifier.data.MapDataFile;
 import net.okocraft.punishmentnotifier.util.Reflections;
 import net.okocraft.punishmentnotifier.util.UUIDParser;
+import net.okocraft.punishmentnotifier.webhook.DiscordWebhookClient;
+import net.okocraft.punishmentnotifier.webhook.WebhookMessage;
 import org.jetbrains.annotations.NotNull;
 import space.arim.libertybans.api.LibertyBans;
 import space.arim.libertybans.api.NetworkAddress;
