@@ -14,6 +14,10 @@ velocityPlugin {
     jarName = "PunishmentNotifier-${project.version}"
 }
 
+tests {
+    junit(libs.junit.bom)
+}
+
 dependencies {
     compileOnly(libs.bans.api)
     testImplementation(libs.bans.api)

@@ -3,7 +3,6 @@ package net.okocraft.punishmentnotifier.webhook;
 import com.google.gson.JsonArray;
 import com.google.gson.JsonObject;
 import org.jspecify.annotations.NullMarked;
-import org.jspecify.annotations.Nullable;
 
 import java.time.Instant;
 
@@ -12,16 +11,27 @@ public sealed interface WebhookMessage {
 
     String toJson();
 
+    private static JsonObject allowedMentions(boolean mentionHere) {
+        JsonArray parse = new JsonArray();
+        if (mentionHere) {
+            parse.add("everyone");
+        }
+        JsonObject allowed = new JsonObject();
+        allowed.add("parse", parse);
+        return allowed;
+    }
+
     record Text(String content) implements WebhookMessage {
         @Override
         public String toJson() {
             JsonObject obj = new JsonObject();
             obj.addProperty("content", this.content);
+            obj.add("allowed_mentions", allowedMentions(false));
             return obj.toString();
         }
     }
 
-    record Embed(@Nullable String mention,
+    record Embed(boolean mentionHere,
                  int color,
                  Instant timestamp,
                  String title,
@@ -38,9 +48,10 @@ public sealed interface WebhookMessage {
             embeds.add(embed);
 
             JsonObject root = new JsonObject();
-            if (this.mention != null) {
-                root.addProperty("content", this.mention);
+            if (this.mentionHere) {
+                root.addProperty("content", "@here");
             }
+            root.add("allowed_mentions", allowedMentions(this.mentionHere));
             root.add("embeds", embeds);
             return root.toString();
         }

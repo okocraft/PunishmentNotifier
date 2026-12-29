@@ -125,7 +125,7 @@ public class AltNotifier {
         }
 
         this.webhook.send(new WebhookMessage.Embed(
-                alert ? "@here" : null,
+                alert,
                 alert ? 0xFF0000 : 0x000000,
                 Instant.now(),
                 alts.size() + " Alt Account(s) Detected: " + name,
